@@ -10,8 +10,8 @@
     <link rel="canonical" href="https://ahazimeh.com/">
     <link rel="icon" href="data:,">
     <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="style.css?v=20261013">
-    <script src="appearance.js"></script>
+    <link rel="stylesheet" href="style.css?v=20261216">
+    <script src="appearance.js?v=20261216"></script>
     <script src="vendor/hairline-kernel.js" defer></script>
     <script src="site.js" defer></script>
     <script type="module" src="figures/landscape.js"></script>
@@ -31,19 +31,21 @@
           <a href="#publications">Research</a>
           <a href="#contact">Contact</a>
         </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" aria-pressed="false" hidden>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" hidden>
           <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3">
-            <circle cx="10" cy="10" r="3.4" />
-            <path d="M10 1.5V4M10 16V18.5M1.5 10H4M16 10H18.5M4 4L5.8 5.8M14.2 14.2L16 16M4 16L5.8 14.2M14.2 5.8L16 4" />
+            <g class="sun">
+              <circle cx="10" cy="10" r="3.4" />
+              <path d="M10 1.5V4M10 16V18.5M1.5 10H4M16 10H18.5M4 4L5.8 5.8M14.2 14.2L16 16M4 16L5.8 14.2M14.2 5.8L16 4" />
+            </g>
+            <path class="moon" d="M17.5 11.2A7.6 7.6 0 0 1 8.8 2.5a7.6 7.6 0 1 0 8.7 8.7Z" />
           </svg>
-          <span data-theme-label>Light mode</span>
         </button>
       </header>
       <div class="main">
         <main id="main">
           <section class="profile" id="about" aria-label="About Adam Hazimeh">
             <div class="profile-copy">
-              <p class="intro">I'm a PhD student and EDIC fellow at <a href="https://www.epfl.ch/" target="_blank" rel="noreferrer">EPFL</a>, advised by <a href="https://lts4www.epfl.ch/~frossard/" target="_blank" rel="noreferrer">Prof. Pascal Frossard</a> in the Signal Processing Laboratory 4 (LTS4).</p>
+              <p class="intro">I'm a PhD student and EDIC fellow at <a href="https://www.epfl.ch/" target="_blank" rel="noreferrer">EPFL</a>, advised by <a href="https://people.epfl.ch/pascal.frossard?lang=en" target="_blank" rel="noreferrer">Prof. Pascal Frossard</a> in the Geometric Representation and AI Lab (GRAIL).</p>
               <p class="profile-research">My research spans LLM alignment (jailbreak detection, backdoors, abliteration) and model merging (task arithmetic).</p>
               <p class="profile-background">Before joining EPFL, I obtained my BE in Computer Science &amp; Engineering from the American University of Beirut (AUB), during which I interned at MIT’s MadryLab.</p>
             </div>
@@ -97,6 +99,14 @@
               <li class="publication">
                 <span class="publication-year">2026</span>
                 <div class="publication-info">
+                  <a class="publication-title" href="https://arxiv.org/abs/2610.08108" target="_blank" rel="noreferrer">Enhancing Diffusion Language Models with Autoregressive Post-Training Weights</a>
+                  <p class="publication-authors">Yiming Qin*, Ke Wang*, Amel Abdelraheem, <strong>Adam Hazimeh</strong>, Pascal Frossard</p>
+                  <p class="publication-venue">arXiv preprint, 2026</p>
+                </div>
+              </li>
+              <li class="publication">
+                <span class="publication-year">2026</span>
+                <div class="publication-info">
                   <a class="publication-title" href="https://arxiv.org/abs/2511.13478" target="_blank" rel="noreferrer">Semantic Document Derendering: SVG Reconstruction via Vision-Language Modeling</a>
                   <p class="publication-authors"><strong>Adam Hazimeh</strong>, Ke Wang, Mark Collier, Gilles Baechler, Efi Kokiopoulou, Pascal Frossard</p>
                   <p class="publication-venue">AAAI Conference on Artificial Intelligence (AAAI), 2026</p>
@@ -132,15 +142,15 @@
             <div class="section-head"><h2>Contact</h2></div>
             <div class="contact-body">
               <div>
-                <span class="email">adam[dot]hazimeh@epfl.ch</span>
-                <p>Signal Processing Laboratory 4 (LTS4)<br>EPFL · Lausanne, Switzerland</p>
+                <span class="email">adam[dot]hazimeh[at]epfl.ch</span>
+                <p>Geometric Representation and AI Lab (GRAIL)<br>EPFL · Lausanne, Switzerland</p>
               </div>
               <div class="contact-links">
                 <a href="https://scholar.google.com/citations?user=UOY5KHYAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Scholar</a>
                 <a href="https://github.com/adamhazimeh" target="_blank" rel="noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/adamhazimeh/" target="_blank" rel="noreferrer">LinkedIn</a>
                 <a href="https://orcid.org/0000-0002-2132-2864" target="_blank" rel="noreferrer">ORCID</a>
-                <a href="https://www.epfl.ch/labs/lts4/people/people-current/" target="_blank" rel="noreferrer">LTS4</a>
+                <a href="https://www.epfl.ch/labs/lts4/" target="_blank" rel="noreferrer">GRAIL</a>
               </div>
             </div>
           </section>

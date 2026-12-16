@@ -12,12 +12,9 @@
   document.addEventListener('DOMContentLoaded', () => {
     const toggle = document.querySelector('[data-theme-toggle]');
     if (!toggle) return;
-    const label = toggle.querySelector('[data-theme-label]');
     function render() {
       root.dataset.colorScheme = scheme;
-      label.textContent = scheme === 'dark' ? 'Light mode' : 'Dark mode';
       toggle.setAttribute('aria-label', scheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
-      toggle.setAttribute('aria-pressed', String(scheme === 'light'));
     }
     toggle.hidden = false;
     render();

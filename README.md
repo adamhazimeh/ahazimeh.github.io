@@ -22,6 +22,6 @@ Open <http://127.0.0.1:8765/>. No build step, package installation, or external 
 - `vendor/`: the unmodified [Hairline](https://github.com/lucasmarkes/hairline) 0.5.0 renderer (commit `a2217852fed6d1a4f20bc7d43d4fad1a3de117b8`) and MIT license. The loupe and document layers adapt its original figures.
 - `CNAME`: custom domain configuration.
 
-When a blogpost is written, add its page and link its title in both listings. Add the arXiv link for “Beyond the Prompt” when available.
+When a blogpost is written, add its page and link its title in both listings.
 
 The default theme is dark navy; the toggle remembers an explicit light/dark choice. Bio paragraphs after the introduction share a font size. Email is plain text. Without JavaScript, the text and navigation remain available and interactive illustrations are hidden.
